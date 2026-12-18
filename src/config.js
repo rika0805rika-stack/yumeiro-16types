@@ -23,7 +23,7 @@ export const CREATOR_NAME = '成田里佳';
  * 公開URL（末尾の / なし）。例：'https://yumeiro.pages.dev'
  * OGP画像の絶対URLに使う。空のままなら、結果URLは開いているページのURLから作る。
  */
-export const SITE_URL = '';
+export const SITE_URL = 'https://rika0805rika-stack.github.io/yumeiro-16types';
 
 /** 結果画像のファイル名の先頭（yumeiro-INFP.png） */
 export const IMAGE_FILE_PREFIX = 'yumeiro';
